@@ -20,3 +20,4 @@ npm run dev
 | Certificats | `src/data/certificates.js` |
 | Traductions anglaises | `src/i18n/en.json` |
 | Autres sections | `src/components/` |
+"# elghazoui.med" 
